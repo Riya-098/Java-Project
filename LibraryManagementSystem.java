@@ -1,1 +1,51 @@
+class Book {
 
+    int bookId;
+    String bookName;
+    String authorName;
+    int authorId;
+    boolean available;
+
+    // Constructor
+    Book(int id, String name, String author, int aId) {
+        bookId = id;
+        bookName = name;
+        authorName = author;
+        authorId = aId;
+        available = true;
+    }
+
+    // Display book information
+    void displayBook() {
+        System.out.println("Book ID: " + bookId);
+        System.out.println("Book Name: " + bookName);
+        System.out.println("Author Name: " + authorName);
+        System.out.println("Author ID: " + authorId);
+
+        if (available == true) {
+            System.out.println("Status: Available");
+        } else {
+            System.out.println("Status: Borrowed");
+        }
+
+        System.out.println("----------------------");
+    }
+}
+
+public class Main {
+
+    static Book books[] = new Book[100];
+    static int totalBooks = 0;
+
+    // Add book
+    static void addBook(int id, String name, String author, int aId) {
+
+        if (totalBooks < books.length) {
+            books[totalBooks] = new Book(id, name, author, aId);
+            totalBooks++;
+
+            System.out.println("Book added successfully!");
+        } else {
+            System.out.println("Library is full!");
+        }
+    }
