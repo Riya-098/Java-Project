@@ -51,3 +51,14 @@ public class Main {
             System.out.println("Library is full!");
         }
     }
+        // Show all books
+    static void showBooks() {
+        if (totalBooks == 0) {
+            System.out.println("No books available.");
+        } else {
+            System.out.println("\n===== ALL BOOKS =====");
+            for (int i = 0; i < totalBooks; i++) {
+                books[i].displayBook();
+            }
+        }
+    }
