@@ -33,7 +33,7 @@ class Book {
         System.out.println("----------------------");
     }
 }
-
+// Created by nazifa
 public class Main {
 
     static Book books[] = new Book[100];
@@ -62,3 +62,17 @@ public class Main {
             }
         }
     }
+    
+    //Main function created by Riya
+        
+    public static void main(String[] args) {
+        System.out.println("================================");
+        System.out.println("   LIBRARY MANAGEMENT SYSTEM");
+        System.out.println("================================");
+
+        addBook(101, "Java Programming", "Nazifa", 252115058);
+        addBook(102, "Data Structures", "Riya", 252115098);
+
+        showBooks();
+    }
+}
